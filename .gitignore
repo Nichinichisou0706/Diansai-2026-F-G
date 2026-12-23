@@ -1,0 +1,25 @@
+# Keil MDK build artifacts (keep .hex)
+*.o
+*.d
+*.crf
+*.axf
+*.dep
+*.lnp
+*.htm
+*.map
+*.lst
+*.sct
+*.bak
+*.uvgui.*
+*.uvguix.*
+*.uvproj.saved_uv4
+DebugConfig/
+Listings/
+Objects/
+*.build_log.htm
+!*.hex
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
